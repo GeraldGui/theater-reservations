@@ -32,13 +32,13 @@ public class Tickets {
         tickets = myObj.nextInt();
         myObj.nextLine();
 
-        fullName = name.substring(name.indexOf(space)) + ", " + name.substring(0, name.indexOf(space));
+        fullName = name.substring(name.indexOf(space) + 1) + ", " + name.substring(0, name.indexOf(space));
 
         if (tickets > 1) {
-            System.out.println(tickets + " tickets reserved for " + travelDate + " under" + fullName);
+            System.out.println(tickets + " tickets reserved for " + travelDate + " under " + fullName);
         }
         else {
-            System.out.println(tickets + " ticket reserved for " + travelDate + " under" + fullName);
+            System.out.println(tickets + " ticket reserved for " + travelDate + " under " + fullName);
         }
     }
 }
